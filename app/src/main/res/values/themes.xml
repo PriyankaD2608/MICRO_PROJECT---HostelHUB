@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.HostelManagementApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">#1E40AF</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/success_green</item>
+        <item name="colorSecondaryVariant">#15803D</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/bg_off_white</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/text_slate_dark</item>
+
+        <!-- Error color -->
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@android:color/white</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_slate_dark</item>
+        <item name="android:textColorSecondary">@color/text_slate_light</item>
+        <item name="android:textColorHint">@color/text_slate_gray</item>
+
+        <!-- TextInputLayout styling -->
+        <item name="textInputStyle">@style/Widget.HostelManagement.TextInputLayout</item>
+
+        <!-- Button styling -->
+        <item name="materialButtonStyle">@style/Widget.HostelManagement.Button</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.HostelManagement.Circle" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.HostelManagement.Rounded" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- Custom TextInputLayout Style -->
+    <style name="Widget.HostelManagement.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/text_input_box_stroke_selector</item>
+        <item name="hintTextColor">@color/primary_blue</item>
+    </style>
+
+    <!-- Custom Button Style -->
+    <style name="Widget.HostelManagement.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/primary_blue</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Tab Text Appearance -->
+    <style name="TextAppearance.HostelManagement.Tab" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+</resources>

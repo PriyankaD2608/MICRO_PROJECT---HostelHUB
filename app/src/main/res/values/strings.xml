@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hostel Management</string>
+    <string name="app_logo">App Logo</string>
+
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+
+    <!-- Registration Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join us to access all hostel services</string>
+
+    <!-- Step Labels -->
+    <string name="step_personal">Personal</string>
+    <string name="step_room">Room Info</string>
+    <string name="step_security">Security</string>
+
+    <!-- Section Titles -->
+    <string name="personal_info">Personal Information</string>
+    <string name="room_info">Room Information</string>
+    <string name="security">Security</string>
+
+    <!-- Input Hints -->
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_roll_number">Roll Number</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="hint_hostel_block">Hostel Block</string>
+    <string name="hint_room_number">Room Number</string>
+    <string name="hint_year">Academic Year</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+
+    <!-- Buttons -->
+    <string name="btn_continue">Continue</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Terms -->
+    <string name="terms_text">I agree to the Terms of Service and Privacy Policy</string>
+
+    <!-- Footer -->
+    <string name="already_have_account">Already have an account?</string>
+    <string name="footer_text">© 2024 Hostel Management System. All rights reserved.</string>
+
+    <!-- Password Strength -->
+    <string name="password_strength">Password Strength: %s</string>
+    <string name="strength_weak">Weak</string>
+    <string name="strength_fair">Fair</string>
+    <string name="strength_good">Good</string>
+    <string name="strength_strong">Strong</string>
+    <string name="strength_very_strong">Very Strong</string>
+
+    <!-- Error Messages -->
+    <string name="error_full_name_required">Full name is required</string>
+    <string name="error_full_name_length">Name must be at least 3 characters</string>
+    <string name="error_full_name_invalid">Name can only contain letters</string>
+    <string name="error_roll_number_required">Roll number is required</string>
+    <string name="error_roll_not_authorized">This roll number is not authorized</string>
+    <string name="error_roll_already_used">This roll number is already registered</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Please enter a valid email</string>
+    <string name="error_mobile_required">Mobile number is required</string>
+    <string name="error_mobile_invalid">Please enter a valid 10-digit mobile number</string>
+    <string name="error_hostel_block_required">Please select a hostel block</string>
+    <string name="error_room_number_required">Please select a room number</string>
+    <string name="error_year_required">Please select your year</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_length">Password must be at least 8 characters</string>
+    <string name="error_confirm_password_required">Please confirm your password</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="error_terms_required">You must agree to the terms</string>
+
+    <!-- Success Messages -->
+    <string name="registration_success">Registration Successful!</string>
+    <string name="registration_success_message">Your account has been created. Please verify your email.</string>
+
+    <!-- Dropdown Options -->
+    <string-array name="hostel_blocks">
+        <item>Block A - North Wing</item>
+        <item>Block B - South Wing</item>
+        <item>Block C - East Wing</item>
+        <item>Block D - West Wing</item>
+        <item>Block E - Central</item>
+    </string-array>
+
+    <string-array name="academic_years">
+        <item>1st Year</item>
+        <item>2nd Year</item>
+        <item>3rd Year</item>
+        <item>4th Year</item>
+    </string-array>
+
+    <!-- Login Screen -->
+    <string name="sign_in_title">Sign In</string>
+    <string name="sign_in_subtitle">Enter your credentials to continue</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="create_new_account">Create Account</string>
+</resources>

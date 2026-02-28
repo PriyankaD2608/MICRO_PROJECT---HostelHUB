@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_hostel"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_drawer_mess"
+            android:icon="@drawable/ic_calendar"
+            android:title="Mess Menu" />
+        <item
+            android:id="@+id/nav_drawer_passes"
+            android:icon="@drawable/ic_badge"
+            android:title="Pass Request" />
+        <item
+            android:id="@+id/nav_water_timing"
+            android:icon="@drawable/ic_notification"
+            android:title="Water Timing" />
+        <item
+            android:id="@+id/nav_activities"
+            android:icon="@drawable/ic_building"
+            android:title="Activities" />
+        <item
+            android:id="@+id/nav_notices"
+            android:icon="@drawable/ic_notification"
+            android:title="Notices" />
+        <item
+            android:id="@+id/nav_contacts"
+            android:icon="@drawable/ic_phone"
+            android:title="Contacts" />
+    </group>
+</menu>

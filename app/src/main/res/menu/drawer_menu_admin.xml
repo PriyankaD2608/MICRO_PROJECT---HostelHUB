@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_dashboard"
+            android:icon="@drawable/ic_hostel"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_admin_manage_mess"
+            android:icon="@drawable/ic_calendar"
+            android:title="Manage Mess" />
+        <item
+            android:id="@+id/nav_admin_manage_passes"
+            android:icon="@drawable/ic_badge"
+            android:title="Pass Approvals" />
+        <item
+            android:id="@+id/nav_admin_manage_rooms"
+            android:icon="@drawable/ic_door"
+            android:title="Manage Rooms" />
+        <item
+            android:id="@+id/nav_admin_notices"
+            android:icon="@drawable/ic_notification"
+            android:title="Post Notices" />
+        <item
+            android:id="@+id/nav_admin_reports"
+            android:icon="@drawable/ic_badge"
+            android:title="System Reports" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_admin_profile"
+                android:icon="@drawable/ic_person"
+                android:title="Profile Settings" />
+            <item
+                android:id="@+id/nav_admin_logout"
+                android:icon="@drawable/ic_door"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>
