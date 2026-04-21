@@ -7,18 +7,13 @@ import android.util.Patterns;
 import android.view.View;
 import android.widget.Toast;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.google.android.gms.tasks.OnCompleteListener;
-import com.google.android.gms.tasks.Task;
 import com.google.android.material.tabs.TabLayout;
-import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.firestore.DocumentSnapshot;
 import com.google.firebase.firestore.FirebaseFirestore;
-import com.priyanka.hostelmanagement.R;
 import com.priyanka.hostelmanagement.databinding.ActivityLoginBinding;
 
 public class LoginActivity extends AppCompatActivity {
@@ -47,6 +42,7 @@ public class LoginActivity extends AppCompatActivity {
         super.onStart();
         FirebaseUser currentUser = mAuth.getCurrentUser();
         if (currentUser != null) {
+            Log.d(TAG, "Auto-logging in user: " + currentUser.getUid());
             checkUserDataAndNavigate(currentUser.getUid());
         }
     }
@@ -136,7 +132,8 @@ public class LoginActivity extends AppCompatActivity {
                     } else {
                         showLoading(false);
                         String error = task.getException() != null ? task.getException().getMessage() : "Authentication failed";
-                        Toast.makeText(LoginActivity.this, error, Toast.LENGTH_SHORT).show();
+                        Log.e(TAG, "Login Failed: " + error);
+                        Toast.makeText(LoginActivity.this, "Login Failed: " + error, Toast.LENGTH_LONG).show();
                     }
                 });
     }
@@ -149,7 +146,7 @@ public class LoginActivity extends AppCompatActivity {
                         DocumentSnapshot document = task.getResult();
                         if (document != null && document.exists()) {
                             String role = document.getString("role");
-                            Log.d(TAG, "User role: " + role);
+                            Log.d(TAG, "Fetched User role: " + role);
                             
                             if (role != null && role.equalsIgnoreCase("admin")) {
                                 navigateToAdminDashboard();
@@ -157,13 +154,14 @@ public class LoginActivity extends AppCompatActivity {
                                 navigateToDashboard();
                             }
                         } else {
-                            Log.e(TAG, "Document does not exist for UID: " + uid);
-                            Toast.makeText(this, "User profile not found. Please register again.", Toast.LENGTH_LONG).show();
-                            mAuth.signOut();
+                            Log.e(TAG, "No Firestore document for UID: " + uid);
+                            Toast.makeText(this, "Profile data not found in Database. Please register again.", Toast.LENGTH_LONG).show();
+                            // mAuth.signOut(); // Removed to allow troubleshooting without losing session
                         }
                     } else {
-                        Log.e(TAG, "Error fetching document", task.getException());
-                        Toast.makeText(this, "Error: " + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
+                        String error = task.getException() != null ? task.getException().getMessage() : "Unknown error";
+                        Log.e(TAG, "Firestore Fetch Error: " + error);
+                        Toast.makeText(this, "Database Error: " + error, Toast.LENGTH_LONG).show();
                     }
                 });
     }
